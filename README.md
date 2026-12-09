@@ -66,9 +66,10 @@ Following commands are available
 
 ## Credits
 
-This extension was created by Oliver Bartsch in 2021 for [b13 GmbH, Stuttgart](https://b13.com).
+Make was created by Oliver Bartsch and is maintained by
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=make), Stuttgart, Germany.
 
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you)
-that help us deliver value in client projects. As part of the way we work,
-we focus on testing and best practices ensuring long-term performance,
-reliability, and results in all our code.
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=make)
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.

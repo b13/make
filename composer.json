@@ -4,7 +4,7 @@
   "type": "typo3-cms-extension",
   "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=make",
   "support": {
-    "docs": "https://github.com/b13/make#readme",
+    "docs": "https://b13.com/typo3-extensions/make?utm_source=packagist&utm_medium=referral&utm_campaign=make",
     "source": "https://github.com/b13/make",
     "issues": "https://github.com/b13/make/issues"
   },

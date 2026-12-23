@@ -2,7 +2,7 @@
   "name": "b13/make",
   "description": "Kickstarter CLI tool for various TYPO3 functionalities",
   "type": "typo3-cms-extension",
-  "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=make",
+  "homepage": "https://b13.com/typo3-extensions/make?utm_source=packagist&utm_medium=referral&utm_campaign=make",
   "support": {
     "docs": "https://b13.com/typo3-extensions/make?utm_source=packagist&utm_medium=referral&utm_campaign=make",
     "source": "https://github.com/b13/make",

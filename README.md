@@ -63,6 +63,7 @@ Following commands are available
 - `make:eventlistener` - Create a new event listener
 - `make:extension` - Create a new extension
 - `make:middleware` - Create a new middleware
+- `make:testing:setup` - Create a docker based testing environment setup (`Build/Scripts/runTests.sh`)
 
 ## Credits
 
